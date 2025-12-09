@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works | LekkerLink</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .step-card {
+            transition: all 0.3s ease;
+        }
+        .step-card:hover {
+            transform: translateY(-5px);
+        }
+        .progress-dot {
+            width: 24px;
+            height: 24px;
+            transition: all 0.3s ease;
+        }
+        .progress-dot.active {
+            width: 32px;
+            height: 32px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+					<a href="home.html">
+    <img src="logo.png" 
+         alt="LekkerLink Logo"
+         class="h-20 w-auto object-contain">
+</div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="home.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Home</a>
+                    <a href="service.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Services</a>
+                    <a href="HowItWorks" class="text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 border-purple-500 text-sm font-medium">How It Works</a>
+                    <a href="about.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">About</a>
+                    <a href="contact.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
+                    <a href="contact.html" class="ml-8 inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">Get Started</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <i data-feather="menu" class="block h-6 w-6"></i>
+                        <i data-feather="x" class="hidden h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="home.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="service.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Services</a>
+                <a href="HowItWorks" class="bg-purple-50 border-purple-500 text-purple-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">How It Works</a>
+                <a href="about.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About</a>
+                <a href="contact.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Contact</a>
+                <a href="contact.html" class="block w-full pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-white bg-purple-600 hover:bg-purple-700">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-purple-600 to-indigo-600 pt-24 pb-16 md:pt-32 md:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                    <span class="block">Simple 4-Step Process</span>
+                    <span class="block text-purple-200">To Get Your Business Online</span>
+                </h1>
+                <p class="mt-3 max-w-md mx-auto text-base text-purple-100 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+                    We make it easy and stress-free to get your professional website up and running.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Steps Section -->
+    <div class="py-12 bg-gray-50 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative">
+                <!-- Progress Line -->
+                <div class="hidden md:block absolute left-1/2 h-full w-1 bg-purple-100 transform -translate-x-1/2"></div>
+                
+                <!-- Mobile Progress Dots -->
+                <div class="md:hidden flex justify-center space-x-4 mb-12">
+                    <div class="progress-dot rounded-full bg-purple-600 active"></div>
+                    <div class="progress-dot rounded-full bg-purple-200"></div>
+                    <div class="progress-dot rounded-full bg-purple-200"></div>
+                    <div class="progress-dot rounded-full bg-purple-200"></div>
+                </div>
+
+                <!-- Step 1 -->
+                <div class="relative mb-16 md:mb-32">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-center md:text-right">
+                            <div class="step-card inline-block bg-white p-8 rounded-xl shadow-lg max-w-md">
+                                <div class="flex justify-center md:justify-end">
+                                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-purple-100 text-purple-600 mb-6">
+                                        <i data-feather="message-square" class="h-8 w-8"></i>
+                                    </div>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">1. Tell Us About Your Business</h3>
+                                <p class="text-gray-600 mb-6">
+                                    Schedule a quick 15-minute call where we'll discuss your business needs, goals, and preferences for your website.
+                                </p>
+                                <div class="flex justify-center md:justify-end">
+                                    <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+                                        Book Your Call
+                                        <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2 md:pl-12">
+                            <div class="bg-white p-6 rounded-lg shadow-lg">
+                                <img src="happy-businesswoman-talking-phone.jpg" alt="Business consultation" class="rounded-lg w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Step Number -->
+                    <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -translate-y-1/2 top-1/2 h-12 w-12 rounded-full bg-purple-600 text-white items-center justify-center font-bold text-xl">
+                        1
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative mb-16 md:mb-32">
+                    <div class="md:flex items-center flex-row-reverse">
+                        <div class="md:w-1/2 md:pl-12 mb-8 md:mb-0 text-center md:text-left">
+                            <div class="step-card inline-block bg-white p-8 rounded-xl shadow-lg max-w-md">
+                                <div class="flex justify-center md:justify-start">
+                                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-purple-100 text-purple-600 mb-6">
+                                        <i data-feather="pen-tool" class="h-8 w-8"></i>
+                                    </div>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">2. We Design Your Website</h3>
+                                <p class="text-gray-600 mb-6">
+                                    Our team creates a custom design tailored to your brand that looks great on phones, tablets, and computers.
+                                </p>
+                                <div class="flex justify-center md:justify-start">
+                                    <a href="service.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+                                        See Our Work
+                                        <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2 md:pr-12">
+                            <div class="bg-white p-6 rounded-lg shadow-lg">
+                                <img src="DesignPic.jpg" alt="Website design" class="rounded-lg w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Step Number -->
+                    <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -translate-y-1/2 top-1/2 h-12 w-12 rounded-full bg-purple-600 text-white items-center justify-center font-bold text-xl">
+                        2
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative mb-16 md:mb-32">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-center md:text-right">
+                            <div class="step-card inline-block bg-white p-8 rounded-xl shadow-lg max-w-md">
+                                <div class="flex justify-center md:justify-end">
+                                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-purple-100 text-purple-600 mb-6">
+                                        <i data-feather="code" class="h-8 w-8"></i>
+                                    </div>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">3. We Build & Test Everything</h3>
+                                <p class="text-gray-600 mb-6">
+                                    Our developers bring your design to life, making sure everything works perfectly before launch.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2 md:pl-12">
+                            <div class="bg-white p-6 rounded-lg shadow-lg">
+                                <img src="BuildPic.jpg" alt="Website development" class="rounded-lg w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Step Number -->
+                    <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -translate-y-1/2 top-1/2 h-12 w-12 rounded-full bg-purple-600 text-white items-center justify-center font-bold text-xl">
+                        3
+                    </div>
+                </div>
+				<!-- Step 4 -->
+<div class="relative">
+    <div class="md:flex items-center flex-row-reverse">
+        <div class="md:w-1/2 md:pl-12 mb-8 md:mb-0 text-center md:text-left">
+            <div class="step-card inline-block bg-white p-8 rounded-xl shadow-lg max-w-md">
+                <div class="flex justify-center md:justify-start">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-purple-100 text-purple-600 mb-6">
+                        <i data-feather="globe" class="h-8 w-8"></i>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">4. Launch & Support</h3>
+                <p class="text-gray-600 mb-6">
+                    We publish your website and provide training. Plus, we're always here for updates and support.
+                </p>
+                <div class="flex justify-center md:justify-start">
+                    <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+                        Get Started Now
+                        <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:block md:w-1/2 md:pr-12">
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <img src="Launch.jpg" alt="Website launch" class="rounded-lg w-full h-auto">
+            </div>
+        </div>
+    </div>
+    <!-- Step Number -->
+    <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -translate-y-1/2 top-1/2 h-12 w-12 rounded-full bg-purple-600 text-white items-center justify-center font-bold text-xl">
+        4
+    </div>
+</div>
+
+
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Timeline Section (Mobile) -->
+    <div class="md:hidden bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-12">
+                <!-- Step 1 -->
+                <div class="relative">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center justify-center h-10 w-10 rounded-full bg-purple-600 text-white font-bold mr-4">
+                            1
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Tell Us About Your Business</h3>
+                    </div>
+                    <p class="text-gray-600 pl-14">
+                        Schedule a quick 15-minute call where we'll discuss your business needs, goals, and preferences for your website.
+                    </p>
+                    <div class="mt-4 pl-14">
+                        <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+                            Book Your Call
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center justify-center h-10 w-10 rounded-full bg-purple-600 text-white font-bold mr-4">
+                            2
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">We Design Your Website</h3>
+                    </div>
+                    <p class="text-gray-600 pl-14">
+                        Our team creates a custom design tailored to your brand that looks great on phones, tablets, and computers.
+                    </p>
+                    <div class="mt-4 pl-14">
+                        <a href="services.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+                            See Our Work
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center justify-center h-10 w-10 rounded-full bg-purple-600 text-white font-bold mr-4">
+                            3
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">We Build & Test Everything</h3>
+                    </div>
+                    <p class="text-gray-600 pl-14">
+                        Our developers bring your design to life, making sure everything works perfectly before launch.
+                    </p>
+                </div>
+
+              <!-- Step 4 -->
+<div class="relative">
+    <div class="flex items-center mb-4">
+        <div class="flex items-center justify-center h-10 w-10 rounded-full bg-purple-600 text-white font-bold mr-4">
+            4
+        </div>
+        <h3 class="text-xl font-bold text-gray-900">Launch & Support</h3>
+    </div>
+    <p class="text-gray-600 pl-14">
+        We publish your website and provide training. Plus, we're always here for updates and support.
+    </p>
+    <div class="mt-4 pl-14">
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700">
+            Get Started Now
+            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+        </a>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-purple-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Ready to get your business online?
+            </h2>
+            <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                Our simple process makes it easy to get started today.
+            </p>
+            <div class="mt-8">
+                <a href="contact.html" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-purple-600 hover:bg-purple-700">
+                    Get Started Free
+                    <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        About LekkerLink
+                    </h3>
+                    <p class="mt-4 text-base text-gray-400">
+                        We're on a mission to help South African small businesses thrive online with affordable, beautiful websites.
+                    </p>
+                    <div class="mt-4 flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="facebook" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="instagram" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="twitter" class="h-6 w-6"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Quick Links
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+                        <li>
+                            <a href="home.html" class="text-base text-gray-400 hover:text-white">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="service.html" class="text-base text-gray-400 hover:text-white">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="text-base text-gray-400 hover:text-white">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="text-base text-gray-400 hover:text-white">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Contact
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+                        <li>
+                            <a href="tel:+27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="phone" class="h-4 w-4 mr-2"></i>
+                                +27 82 123 4567
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:hello@lekkerlink.co.za" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="mail" class="h-4 w-4 mr-2"></i>
+                                hello@lekkerlink.co.za
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="message-square" class="h-4 w-4 mr-2"></i>
+                                WhatsApp Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-base text-gray-400">
+                    &copy; 2025 LekkerLink. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = this.querySelector('i:not(.hidden)');
+            const closeIcon = this.querySelector('i.hidden');
+            
+            menu.classList.toggle('hidden');
+            menuIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Animate steps on scroll
+        gsap.utils.toArray('.step-card').forEach((card, index) => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 80%",
+                    toggleActions: "play none none none",
+                    onEnter: () => {
+                        if (window.innerWidth < 768) {
+                            const dots = document.querySelectorAll('.progress-dot');
+                            dots.forEach((dot, i) => {
+                                if (i <= index) {
+                                    dot.classList.remove('bg-purple-200');
+                                    dot.classList.add('bg-purple-600');
+                                } else {
+                                    dot.classList.remove('bg-purple-600');
+                                    dot.classList.add('bg-purple-200');
+                                }
+                            });
+                        }
+                    }
+                },
+                y: 30,
+                opacity: 0,
+                duration: 0.8,
+                delay: index * 0.1
+            });
+        });
+    </script>
+</body>
+</html>

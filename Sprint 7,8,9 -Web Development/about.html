@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | LekkerLink</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .about-gradient {
+            background: linear-gradient(135deg, #6B46C1 0%, #3B82F6 100%);
+        }
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #8B5CF6;
+            border: 3px solid white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+					<a href="home.html">
+    <img src="logo.png" 
+         alt="LekkerLink Logo"
+         class="h-20 w-auto object-contain">
+</div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="home.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Home</a>
+                    <a href="service.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Services</a>
+                    <a href="HowItWorks.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">How It Works</a>
+                    <a href="about.html" class="text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 border-purple-500 text-sm font-medium">About</a>
+                    <a href="contact.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
+                    <a href="contact.html" class="ml-8 inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">Get Started</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <i data-feather="menu" class="block h-6 w-6"></i>
+                        <i data-feather="x" class="hidden h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="home.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="service.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Services</a>
+                <a href="HowItWorks.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">How It Works</a>
+                <a href="about.html" class="bg-purple-50 border-purple-500 text-purple-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About</a>
+                <a href="contact.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Contact</a>
+                <a href="contact.html" class="block w-full pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-white bg-purple-600 hover:bg-purple-700">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-purple-600 pt-24 pb-16 md:pt-32 md:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl lg:text-6xl">
+                    Our Story
+                </h1>
+                <p class="mt-6 max-w-2xl mx-auto text-xl text-purple-100">
+                    Connecting South African businesses to the digital world since 2025
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <div class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16">
+                <div class="mb-12 lg:mb-0">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Why we started LekkerLink
+                    </h2>
+                    <p class="mt-6 text-lg text-gray-500">
+                        After seeing countless talented South African entrepreneurs struggle with expensive, complicated website solutions, we knew there had to be a better way. In 2025, we set out to create simple, affordable digital solutions tailored specifically for local small businesses.
+                    </p>
+                    <div class="mt-8">
+                        <div class="inline-flex rounded-md shadow">
+                            <a href="contact.html" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-purple-600 hover:bg-purple-700">
+                                Join Our Story
+                                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="relative rounded-lg overflow-hidden">
+                        <img class="w-full h-auto" src="why-we-started.jpg" alt="LekkerLink team working">
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black opacity-30"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mission Section -->
+    <div class="bg-gray-50 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">Our Mission</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Empowering local entrepreneurs
+                </p>
+            </div>
+            <div class="grid grid-cols-1 gap-8 sm:grid-cols-3">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                        <i data-feather="globe" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Digital Access</h3>
+                    <p class="mt-2 text-base text-gray-500">
+                        We believe every business deserves an online presence, regardless of budget or technical skills.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                        <i data-feather="heart" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Local Focus</h3>
+                    <p class="mt-2 text-base text-gray-500">
+                        Our solutions are designed specifically for South African businesses and their unique needs.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                        <i data-feather="zap" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Simple Solutions</h3>
+                    <p class="mt-2 text-base text-gray-500">
+                        We remove the complexity from going digital so you can focus on running your business.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">Our Journey</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Milestones & Achievements
+                </p>
+            </div>
+            <div class="relative pl-12">
+                <div class="absolute left-0 top-0 h-full w-0.5 bg-gray-200"></div>
+                
+                <div class="relative mb-12 timeline-item">
+                    <h3 class="text-xl font-bold text-gray-900">2025 - Humble Beginnings</h3>
+                    <p class="mt-2 text-gray-600">
+                        Founded in Cape Town, 2025, by Founder & CEO - Nur Amod.
+                    </p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Team Section -->
+    <div class="bg-gray-50 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">Meet The Team</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    The people behind LekkerLink
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Passionate about helping South African businesses succeed online
+                </p>
+            </div>
+<div class="flex justify-center">
+    <div class="team-card bg-white rounded-lg overflow-hidden shadow-md transition-all duration-300 max-w-sm">
+        <img class="w-full h-56 object-cover" src="Bossman.jpg" alt="Nomsa Khumalo">
+        <div class="p-6">
+            <h3 class="text-lg font-medium text-gray-900">Nur Amod</h3>
+            <p class="mt-1 text-sm text-purple-600">Founder & CEO</p>
+            <p class="mt-2 text-sm text-gray-500">
+                IT student and system builder focused on developing reliable software solutions that make small businesses more efficient and competitive.
+            </p>
+        </div>
+    </div>
+</div>
+
+                </div>
+            </div>
+
+    <!-- CTA Section -->
+    <div class="bg-purple-700">
+        <div class="max-w-2xl mx-auto text-center py-16 px-4 sm:py-20 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                <span class="block">Ready to be part of our story?</span>
+                <span class="block text-purple-200">Let's build something amazing together.</span>
+            </h2>
+            <div class="mt-8 flex justify-center">
+                <div class="inline-flex rounded-md shadow">
+                    <a href="contact.html" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-purple-600 bg-white hover:bg-purple-50">
+                        Get Started
+                        <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        About LekkerLink
+                    </h3>
+                    <p class="mt-4 text-base text-gray-400">
+                        We're on a mission to help South African small businesses thrive online with affordable, beautiful websites.
+                    </p>
+                    <div class="mt-4 flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="facebook" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="instagram" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="twitter" class="h-6 w-6"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Quick Links
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+					 <li>
+                            <a href="home.html" class="text-base text-gray-400 hover:text-white">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="service.html" class="text-base text-gray-400 hover:text-white">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="HowItWorks.html" class="text-base text-gray-400 hover:text-white">
+                                How It Works
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="text-base text-gray-400 hover:text-white">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Contact
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+                        <li>
+                            <a href="tel:+27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="phone" class="h-4 w-4 mr-2"></i>
+                                +27 82 123 4567
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:hello@lekkerlink.co.za" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="mail" class="h-4 w-4 mr-2"></i>
+                                hello@lekkerlink.co.za
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="message-square" class="h-4 w-4 mr-2"></i>
+                                WhatsApp Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-base text-gray-400">
+                    &copy; 2025 LekkerLink. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = this.querySelector('i:not(.hidden)');
+            const closeIcon = this.querySelector('i.hidden');
+            
+            menu.classList.toggle('hidden');
+            menuIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Animate team cards on scroll
+        gsap.utils.toArray('.team-card').forEach(card => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 80%",
+                    toggleActions: "play none none none"
+                },
+                y: 30,
+                opacity: 0,
+                duration: 0.8
+            });
+        });
+
+        // Animate timeline items
+        gsap.utils.toArray('.timeline-item').forEach(item => {
+            gsap.from(item, {
+                scrollTrigger: {
+                    trigger: item,
+                    start: "top 80%",
+                    toggleActions: "play none none none"
+                },
+                x: -30,
+                opacity: 0,
+                duration: 0.8
+            });
+        });
+    </script>
+</body>
+</html>

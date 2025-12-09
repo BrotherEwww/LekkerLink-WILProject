@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | LekkerLink</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .pricing-card {
+            transition: all 0.3s ease;
+        }
+        .pricing-card:hover {
+            transform: scale(1.03);
+        }
+        .pricing-card.popular {
+            border: 2px solid #7C3AED;
+            position: relative;
+        }
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: #7C3AED;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+   <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+					<a href="home.html">
+    <img src="logo.png"  
+         alt="LekkerLink Logo"
+         class="h-20 w-auto object-contain">
+</div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="home.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Home</a>
+                    <a href="service.html" class="text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 border-purple-500 text-sm font-medium">Services</a>
+                    <a href="HowItWorks.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">How It Works</a>
+                    <a href="about.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">About</a>
+                    <a href="contact.html" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
+                    <a href="contact.html" class="ml-8 inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">Get Started</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <i data-feather="menu" class="block h-6 w-6"></i>
+                        <i data-feather="x" class="hidden h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="home.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="service.html" class="bg-purple-50 border-purple-500 text-purple-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Services</a>
+                <a href="HowItWorks.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">How It Works</a>
+                <a href="about.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About</a>
+                <a href="contact.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Contact</a>
+                <a href="contact.html" class="block w-full pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-white bg-purple-600 hover:bg-purple-700">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-purple-600 pt-24 pb-16 md:pt-32 md:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                    <span class="block">Everything You Need</span>
+                    <span class="block text-purple-200">To Grow Online</span>
+                </h1>
+                <p class="mt-3 max-w-md mx-auto text-base text-purple-100 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+                    Affordable, professional services designed specifically for South African small businesses.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="py-12 bg-gray-50 sm:py-16" id="websites">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">Our Services</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Digital solutions made simple
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    We handle the tech so you can focus on your business.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+                    <!-- Website Creation -->
+                    <div class="service-card relative bg-white p-6 rounded-lg shadow-md transition-all duration-300 ease-in-out overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-500 to-purple-600 opacity-10"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="globe" class="h-6 w-6"></i>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Professional Website Creation</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Get a beautiful, mobile-friendly website tailored to your business. We handle design, development, and setup so you don't have to.
+                            </p>
+                            <ul class="mt-4 space-y-2">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Custom design that reflects your brand</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Mobile-optimized for all devices</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Fast loading speeds</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Easy content updates</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Online Booking -->
+                    <div class="service-card relative bg-white p-6 rounded-lg shadow-md transition-all duration-300 ease-in-out overflow-hidden" id="booking">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-500 to-purple-600 opacity-10"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="calendar" class="h-6 w-6"></i>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Online Booking System</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Let customers book appointments 24/7 with our easy-to-use booking system integrated directly into your website.
+                            </p>
+                            <ul class="mt-4 space-y-2">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Real-time availability</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Automatic reminders</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Calendar sync</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Secure payments</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Branding -->
+                    <div class="service-card relative bg-white p-6 rounded-lg shadow-md transition-all duration-300 ease-in-out overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-500 to-purple-600 opacity-10"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="pen-tool" class="h-6 w-6"></i>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Branding Assistance</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Need help defining your visual identity? We'll create a cohesive look that makes your business stand out.
+                            </p>
+                            <ul class="mt-4 space-y-2">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Logo design</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Color palette selection</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Font pairing recommendations</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Brand style guide</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SEO & Marketing -->
+                    <div class="service-card relative bg-white p-6 rounded-lg shadow-md transition-all duration-300 ease-in-out overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-500 to-purple-600 opacity-10"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="bar-chart-2" class="h-6 w-6"></i>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">SEO & Digital Marketing</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Get found by customers searching for your services with our search engine optimization and marketing services.
+                            </p>
+                            <ul class="mt-4 space-y-2">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Keyword research</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">On-page optimization</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Local SEO setup</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-purple-500"></i>
+                                    <span class="ml-2 text-gray-600">Google My Business setup</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <div class="py-12 bg-white sm:py-16" id="pricing">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="sm:flex sm:flex-col sm:align-center">
+                <div class="lg:text-center">
+                    <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">Pricing</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        Simple, transparent pricing
+                    </p>
+                    <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                        Affordable packages with no hidden fees.
+                    </p>
+                </div>
+                <div class="mt-12 space-y-4 sm:mt-16 sm:space-y-0 sm:grid sm:grid-cols-3 sm:gap-6 lg:max-w-4xl lg:mx-auto xl:max-w-none xl:mx-0">
+                    <!-- Starter Plan -->
+                    <div class="pricing-card border border-gray-200 rounded-lg shadow-sm divide-y divide-gray-200">
+                        <div class="p-6">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Starter</h3>
+                            <p class="mt-4 text-sm text-gray-500">
+                                Perfect for new businesses getting online
+                            </p>
+                            <p class="mt-8">
+                                <span class="text-4xl font-extrabold text-gray-900">R499</span>
+                                <span class="text-base font-medium text-gray-500">/month</span>
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                + R1,999 setup fee
+                            </p>
+                            <a href="contact.html" class="mt-8 block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">
+                                Get started
+                            </a>
+                        </div>
+                        <div class="pt-6 pb-8 px-6">
+                            <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                            <ul class="mt-6 space-y-4">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">5-page website</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Mobile responsive</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Basic contact form</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Social media links</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="x" class="flex-shrink-0 h-5 w-5 text-gray-400"></i>
+                                    <span class="ml-3 text-base text-gray-500">Online booking</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="x" class="flex-shrink-0 h-5 w-5 text-gray-400"></i>
+                                    <span class="ml-3 text-base text-gray-500">E-commerce</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Popular Plan -->
+                    <div class="pricing-card popular rounded-lg shadow-lg">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="p-6">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Business</h3>
+                            <p class="mt-4 text-sm text-gray-500">
+                                Everything you need to grow
+                            </p>
+                            <p class="mt-8">
+                                <span class="text-4xl font-extrabold text-gray-900">R899</span>
+                                <span class="text-base font-medium text-gray-500">/month</span>
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                + R2,999 setup fee
+                            </p>
+                            <a href="contact.html" class="mt-8 block w-full bg-purple-600 border border-purple-600 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-purple-700">
+                                Get started
+                            </a>
+                        </div>
+                        <div class="pt-6 pb-8 px-6">
+                            <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                            <ul class="mt-6 space-y-4">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">10-page website</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Online booking system</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Client management</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Basic SEO setup</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Monthly analytics</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="x" class="flex-shrink-0 h-5 w-5 text-gray-400"></i>
+                                    <span class="ml-3 text-base text-gray-500">E-commerce</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Premium Plan -->
+                    <div class="pricing-card border border-gray-200 rounded-lg shadow-sm divide-y divide-gray-200">
+                        <div class="p-6">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Premium</h3>
+                            <p class="mt-4 text-sm text-gray-500">
+                                For established businesses ready to scale
+                            </p>
+                            <p class="mt-8">
+                                <span class="text-4xl font-extrabold text-gray-900">R1,499</span>
+                                <span class="text-base font-medium text-gray-500">/month</span>
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                + R4,999 setup fee
+                            </p>
+                            <a href="contact.html" class="mt-8 block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">
+                                Get started
+                            </a>
+                        </div>
+                        <div class="pt-6 pb-8 px-6">
+                            <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                            <ul class="mt-6 space-y-4">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Unlimited pages</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">E-commerce store</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Advanced booking</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Priority support</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Monthly SEO</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="flex-shrink-0 h-5 w-5 text-green-500"></i>
+                                    <span class="ml-3 text-base text-gray-500">Branding package</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Solutions -->
+    <div class="bg-purple-50 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        <span class="block">Need something special?</span>
+                        <span class="block text-purple-600">We do custom solutions too.</span>
+                    </h2>
+                    <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                        Have unique requirements? Our team can build a custom solution tailored exactly to your business needs.
+                    </p>
+                    <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0">
+                        <div class="rounded-md shadow">
+                            <a href="contact.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-purple-600 hover:bg-purple-700 md:py-4 md:text-lg md:px-10">
+                                Request a Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center">
+                    <div class="relative mx-auto w-full rounded-lg shadow-lg lg:max-w-md overflow-hidden">
+                        <img src="CustomDesign.jpg" alt="Custom web development" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="bg-white py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-purple-600 font-semibold tracking-wide uppercase">FAQs</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Frequently asked questions
+                </p>
+            </div>
+            <div class="mt-12">
+                <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-12">
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">How long does it take to get my website?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            Most websites are completed within 7-14 days from when we receive all your content. Complex projects may take slightly longer.
+                        </dd>
+                    </div>
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Do I need to provide my own domain name?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            You can use your existing domain or we can help you register a new one (additional cost applies for registration).
+                        </dd>
+                    </div>
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Can I update my website myself?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            Yes! We provide easy-to-use tools and training to manage your content. Or we can handle updates for you.
+                        </dd>
+                    </div>
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">What if I don't have professional photos?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            We can use stock images to start, and recommend affordable local photographers for when you're ready.
+                        </dd>
+                    </div>
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Is there a contract or long-term commitment?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            No long-term contracts. Month-to-month service that you can cancel anytime with 30 days notice.
+                        </dd>
+                    </div>
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-500 text-white">
+                                <i data-feather="help-circle" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">What makes LekkerLink different from other website builders?</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-500">
+                            We provide personalized service, local expertise, and designs tailored specifically for South African small businesses - not generic templates.
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 lg:py-16">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                        <span class="block">Ready to get online?</span>
+                        <span class="block text-purple-400">Let's build something amazing.</span>
+                    </h2>
+                    <p class="mt-3 max-w-3xl text-lg text-gray-300">
+                        Get started with a free consultation to discuss your needs.
+                    </p>
+                </div>
+                <div class="mt-8 lg:mt-0">
+                    <div class="inline-flex rounded-md shadow">
+                        <a href="contact.html" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-purple-600 bg-white hover:bg-gray-50">
+                            Contact Us Today
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <div class="ml-3 inline-flex">
+                        <a href="HowItWorks.html" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-purple-600 hover:bg-purple-700">
+                            How It Works
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        About LekkerLink
+                    </h3>
+                    <p class="mt-4 text-base text-gray-400">
+                        We're on a mission to help South African small businesses thrive online with affordable, beautiful websites.
+                    </p>
+                    <div class="mt-4 flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="facebook" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="instagram" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-gray-300">
+                            <i data-feather="twitter" class="h-6 w-6"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Quick Links
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+                        <li>
+                            <a href="home.html" class="text-base text-gray-400 hover:text-white">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="HowItWorks.html" class="text-base text-gray-400 hover:text-white">
+                                How It Works
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="text-base text-gray-400 hover:text-white">
+                                About Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="text-base text-gray-400 hover:text-white">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                        Contact
+                    </h3>
+                    <ul class="mt-4 space-y-2">
+                        <li>
+                            <a href="tel:+27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="phone" class="h-4 w-4 mr-2"></i>
+                                +27 82 123 4567
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:hello@lekkerlink.co.za" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="mail" class="h-4 w-4 mr-2"></i>
+                                hello@lekkerlink.co.za
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/27821234567" class="text-base text-gray-400 hover:text-white flex items-center">
+                                <i data-feather="message-square" class="h-4 w-4 mr-2"></i>
+                                WhatsApp Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-base text-gray-400">
+                    &copy; 2025 LekkerLink. All rights reserved.
+                </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = this.querySelector('i:not(.hidden)');
+            const closeIcon = this.querySelector('i.hidden');
+            
+            menu.classList.toggle('hidden');
+            menuIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Animate elements on scroll
+        gsap.utils.toArray('.service-card').forEach(card => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 80%",
+                    toggleActions: "play none none none"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 0.8
+            });
+        });
+    </script>
+</body>
+</html>
